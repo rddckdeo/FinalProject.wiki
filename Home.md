@@ -12,8 +12,9 @@
 <div>
  <details>
  <summary>main Page</summary>
- -  [[⭐Main Page]]
+ -  [[⭐Main Page]] <br>
 </div>
+
 <div>
 <details>
 <summary> 로그인 회원가입 </summary>
