@@ -8,7 +8,6 @@
 ![image](https://github.com/rddckdeo/FinalProject/assets/150643230/889e7bfa-8e0c-48b6-8ac0-a90112940ee9)
 
 내가 담당한 기능 설명
-# Home
 <summary> 나의 기능 </summary>
 <div>
  <details>
@@ -18,20 +17,21 @@
 <div>
 <details>
 <summary> 로그인 회원가입 </summary>
--  [[⭐intro]] <br>
+-  [[⭐intro 1]] <br>
 -  [[⭐로그인]] <br>
 -  [[⭐회원가입]] 
 </div>
 <div>
 <details>
 <summary> Admin Page </summary>
--  [[⭐intro]] <br>
+-  [[⭐intro 2]] <br>
 -  [[⭐Summary]] <br>
 -  [[⭐게시판 List]] <br>
 </div>
 <div>
 <details>
 <summary> 알림 기능 </summary>
--  [[⭐intro]] <br>
+-  [[⭐intro 3]] <br>
 -  [[⭐알림 기능]]
 </div>
+
